@@ -4,8 +4,9 @@
 
 ## 当前版本
 
-- **v1.2.0** — `apk/youxun-v1.2.0.apk`
+- **v1.2.1** — `apk/youxun-v1.2.1.apk`
 - 版本清单：`latest.json`
+- 旧版本：v1.2.0 → `apk/youxun-v1.2.0.apk`
 
 ## 更新流程
 
