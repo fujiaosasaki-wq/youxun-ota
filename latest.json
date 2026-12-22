@@ -3,7 +3,7 @@
   "versionCode": 3,
   "versionName": "1.2.0",
   "sizeBytes": 131001,
-  "sha256": "441f59ea967f109369c0c6011bc0fc4a24caa9e1ce6640ea6369ba923f92ada1",
+  "sha256": "e04da40ac0a13684fa808ec4bae313ac1c28f7e3350b86a037fdcbb459f342f8",
   "apkUrl": "https://api.github.com/repos/fujiaosasaki-wq/youxun-ota/contents/apk/youxun-v1.2.0.apk?ref=main",
   "apkFallbackUrl": "https://gcore.jsdelivr.net/gh/fujiaosasaki-wq/youxun-ota@main/apk/youxun-v1.2.0.apk",
   "notes": [
