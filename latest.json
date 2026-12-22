@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "sizeBytes": 131001,
+  "sha256": "441f59ea967f109369c0c6011bc0fc4a24caa9e1ce6640ea6369ba923f92ada1",
+  "apkUrl": "https://api.github.com/repos/fujiaosasaki-wq/youxun-ota/contents/apk/youxun-v1.2.0.apk?ref=main",
+  "apkFallbackUrl": "https://gcore.jsdelivr.net/gh/fujiaosasaki-wq/youxun-ota@main/apk/youxun-v1.2.0.apk",
+  "notes": [
+    "游戏详情页改为玩家看板：当前卡池、下一期卡池、新角色、前瞻兑换码。",
+    "兑换码可点按复制、复制全部，并显示有效期；过期码折叠。",
+    "未证实爆料和更多官方资讯默认折叠。",
+    "首页游戏卡显示当前卡池剩余天数和有效兑换码数量。",
+    "主页顶部精简为「主页 + 日期」。",
+    "新增「检查更新」：启动自动检查，下载校验后交给系统安装。"
+  ],
+  "publishedAt": "2026-12-22T14:52:17.578Z"
+}
