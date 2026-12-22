@@ -1,18 +1,17 @@
 {
   "schema": 1,
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "sizeBytes": 131001,
-  "sha256": "f5aa8032f98eaae9df5755b5ddbb42af283f5396ef1d2857b6016b3018a7b230",
-  "apkUrl": "https://api.github.com/repos/fujiaosasaki-wq/youxun-ota/contents/apk/youxun-v1.2.0.apk?ref=main",
-  "apkFallbackUrl": "https://gcore.jsdelivr.net/gh/fujiaosasaki-wq/youxun-ota@main/apk/youxun-v1.2.0.apk",
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "sizeBytes": 135100,
+  "sha256": "fd4b15a93c540444fc37b6ff6080b6265bfbb219eebb431520a4898a720cb620",
+  "apkUrl": "https://api.github.com/repos/fujiaosasaki-wq/youxun-ota/contents/apk/youxun-v1.2.1.apk?ref=main",
+  "apkFallbackUrl": "https://gcore.jsdelivr.net/gh/fujiaosasaki-wq/youxun-ota@main/apk/youxun-v1.2.1.apk",
   "notes": [
-    "游戏详情页改为玩家看板：当前卡池、下一期卡池、新角色、前瞻兑换码。",
-    "兑换码可点按复制、复制全部，并显示有效期；过期码折叠。",
-    "未证实爆料和更多官方资讯默认折叠。",
-    "首页游戏卡显示当前卡池剩余天数和有效兑换码数量。",
-    "主页顶部精简为「主页 + 日期」。",
-    "新增「检查更新」：启动自动检查，下载校验后交给系统安装。"
+    "新增：每个有效兑换码显示官方奖励内容，官方没写时显示「奖励以游戏内为准」。",
+    "复制单个码或「复制全部」后自动显示「已兑换」标签，1 小时后自动移除。",
+    "AI 问答与资讯整理切换为 deepseek-v4-pro，开启思考 max。",
+    "修复新角色与当前卡池重复、被截断而不完整的问题。",
+    "兑换码过期判断精确到分钟；首页长角色名可换行显示。"
   ],
-  "publishedAt": "2026-12-22T14:52:17.578Z"
+  "publishedAt": "2026-12-22T15:33:55.863Z"
 }
