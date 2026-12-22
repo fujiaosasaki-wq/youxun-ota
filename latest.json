@@ -3,15 +3,16 @@
   "versionCode": 4,
   "versionName": "1.2.1",
   "sizeBytes": 135100,
-  "sha256": "fd4b15a93c540444fc37b6ff6080b6265bfbb219eebb431520a4898a720cb620",
+  "sha256": "37031e898ecc1b2459d7ccd1bbf5abbc329e42b667b962cc4dce8503f7923385",
   "apkUrl": "https://api.github.com/repos/fujiaosasaki-wq/youxun-ota/contents/apk/youxun-v1.2.1.apk?ref=main",
   "apkFallbackUrl": "https://gcore.jsdelivr.net/gh/fujiaosasaki-wq/youxun-ota@main/apk/youxun-v1.2.1.apk",
   "notes": [
-    "新增：每个有效兑换码显示官方奖励内容，官方没写时显示「奖励以游戏内为准」。",
+    "每个有效兑换码显示官方奖励内容；官方没写时显示「奖励以游戏内为准」。",
     "复制单个码或「复制全部」后自动显示「已兑换」标签，1 小时后自动移除。",
     "AI 问答与资讯整理切换为 deepseek-v4-pro，开启思考 max。",
     "修复新角色与当前卡池重复、被截断而不完整的问题。",
-    "兑换码过期判断精确到分钟；首页长角色名可换行显示。"
+    "兑换码过期判断精确到分钟；首页长角色名可换行显示。",
+    "联网改用 DeepSeek 官方 Search API（v4-pro 不支持旧 server-side tools），并缩短搜索超时防止卡住。"
   ],
-  "publishedAt": "2026-12-22T15:33:55.863Z"
+  "publishedAt": "2026-12-22T16:27:30.362Z"
 }
